@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gitea API Access"
+  short_description: "Use Gitea APIs from local Git remotes"
+  default_prompt: "Use $gitea-api-access to inspect this repository through its Gitea API."
